@@ -1,14 +1,13 @@
-Welcome to the CEG4110 Team 7 - Voice wiki!
+## Welcome to the CEG4110 Team 7 - Voice wiki!
 
-Joshc5: Requirements Workflow
+**Joshc5:** Requirements Workflow
 
+**devinjamesk:** Analysis workflow
 
-devinjamesk: Analysis workflow
+**kcopper:** Design Workflow
 
-kcopper: Design Workflow
+**sonicprime1:** Implementation Workflow
 
-sonicprime1: Implementation Workflow
-
-dontaylor6000: Testing Workflow
+**dontaylor6000:** Testing Workflow
 
 https://ceg4110team7.slack.com
