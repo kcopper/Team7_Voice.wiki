@@ -23,7 +23,7 @@
 **Glossary:** if needed, Dictionary with definitions in case of ‘technical words’.
 
 **Business Model/Process Example:**
-![business diagram example](http://imgur.com/LcGmctv)
+![business diagram example](http://i.imgur.com/LcGmctv.png)
 
 **Use Case Example:**
-![use case example](http://imgur.com/xmajr13)
+![use case example](http://i.imgur.com/xmajr13.png)
