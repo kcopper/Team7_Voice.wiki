@@ -3,12 +3,14 @@
 
 [[Business Contract]]
 
-[[Requirements Workflow]]
 
-[[Analysis Workflow]]
+# Workflows
+[[Requirements]]
 
-[[Design Workflow]]
+[[Analysis]]
 
-[[Implementation Workflow]]
+[[Design]]
 
-[Testing Workflow]]
+[[Implementation]]
+
+[[Testing]]
