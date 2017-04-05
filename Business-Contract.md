@@ -23,10 +23,15 @@ The parties agree as follows:
 
 “Client” (Dr. Bourbakis) will provide the necessary personnel to work alongside this team and provide timely feedback and any necessary information. 
 In addition to the stated above, Team 7 agrees to assign named personnel to this project that is deemed critical for the success of the “Project” (Voice) by the “Client” (Dr.Bourbakis). The list of such personnel is: 
+
 •	Josh Corbin, Requirements
+
 •	Devin Kloos, Analysis
+
 •	Kevin Copper, Design
+
 •	Patrick Donavan, Implementation
+
 •	Donald Taylor, Testing
 
 5. Change Orders
