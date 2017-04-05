@@ -50,6 +50,13 @@ In addition to the stated above, Team 7 agrees to assign named personnel to this
 
 **7. Requirements**
 7.1 Project Outline. The voice recognition software will be used in a health care setting for Doctor's to be able to access and read out important and confidential information on their patient's medical device such as vitals and other data. The voice software will define simple words to use as "passwords". Then the voice software will check the pattern of the doctor's voice. If the voice recording is above 75% matching for the authorized Doctor, then he/she will be authenticated and be granted access to that medical devices data. If the voice pattern does not exceed 75% matching, then he/she can try again. Lastly, if the attempts to authenticate fail 3 or more times, then the device decides that this user attempting to authenticate is not the authorized Doctor and will not allow them access.
+7.2 Application Domain. Health Care, Doctor's Office, Hospital
+7.3 Need. Effective voice detection is used to authenticate a user (Doctor) so that he/she can read out vitals, data, information from that patient's medical device.
+7.4 Users. People using this software will be the doctor of that patient.
+7.5 Deadline. April 27th, 2017.
+7.6 Reliaiblity. Product must be operational 99% of the time or the mean time between failures must be at least 4 months.
+7.7 HIPPA. The product must be effective and accurate to ensure HIPPA/privacy laws are enforced. Only the authorized doctor should be granted access to the medical device's data which they are authorized to access (their own assigned patient's medical device). 
+ 
 
 **8. Change Orders**
 8.1. Changes. The Customer may at any time request changes to the Specifications.
