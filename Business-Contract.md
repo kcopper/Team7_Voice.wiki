@@ -4,6 +4,7 @@ Software Development Agreement
 This Software Development Agreement is made on April 11, 2017 between Team 7, whose principal place of residence is at Wright State University, and Dr. Nikolas Bourbakis, a CEG 4110 corporation with its principal place of business located at Room 207, Student Success Center. 
 
 The parties agree as follows:
+
 **1. Definitions.** In addition to the terms defined above, the following definitions apply:
 1.1. "Confidential Information" means all business-related information, written or oral, that the Customer discloses or makes available to the Developer, directly or indirectly, through any means of communication or observation.
 1.2. "Software" means the programs created/used for the medical device voice detection system, and all associated documentation and other instructions.
