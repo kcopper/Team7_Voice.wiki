@@ -47,39 +47,48 @@ In addition to the stated above, Team 7 agrees to assign named personnel to this
 7. Support and Maintenance
 7.1. Initial Period. The Developer shall provide the Customer no support and maintenance services post April 25th due to class constraints. Until then, the Developer shall provide the Customer maintenance if needed.
 
-8. Fees and Expenses
+8. Fees, Expenses, and Time
 8.1. Fees. The Customer shall pay the Developer
 (a) $5,000 upon signature of this agreement as a down payment, and
 (b) $200 for every hour spent working on the Voice Software by Team 7. 
 8.2. Expenses. The Customer shall reimburse the Developer for all reasonable expenses that the Developer incurs in developing the Software, but only if the Customer has given its prior approval to the expenses.
-8.3. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
-8.4. Late Payments. Any amount not paid when due will bear interest from the due date until paid at a rate equal to [1]% per month ([12.68]% annually) or the maximum allowed by law, whichever is less.
+8.3 Time. The Voice Project shall take the Developers (Team 7) roughly 60 hours. 
+8.4. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
+8.5. Late Payments. Any amount not paid when due will bear interest from the due date until paid at a rate equal to [1]% per month ([12.68]% annually) or the maximum allowed by law, whichever is less.
+
 9. Term. This agreement will begin on April 11, 2017 and continue until the Developer has performed all its obligations under this agreement, unless terminated earlier.
+
 10. Representations. The Developer represents and warrants to the Customer as follows, acknowledging that the Customer is relying on these representations and warranties:
 10.1. Right to Assign. The Developer is the sole author of the Software and has, and will have, the authority to assign rights to the Software to the Customer under this agreement.
 10.2. No Infringement. The Developer's use of the Software will not infringe upon the intellectual property, contractual, or other proprietary or personal rights of any person.
+
 11. Warranties
 11.1. Limited Media Warranty. The Developer warrants that, for a period of 7 days following delivery of the Software, the media upon which the Software is delivered will be free from defects in materials and workmanship under normal use. The Developer's sole obligation in this regard will be to provide the Customer with a performing copy of the Software within a reasonable time following the Customer's written notice to the Developer of the defect.
 11.2. Limited Support Warranty. For a period of 7 days following the delivery OR installation of the Software, the Developer shall perform its maintenance and support services consistent with generally accepted industry standards, but only if the Software is installed and operated in accordance with the Developer's documentation and other instructions.
 11.3. Limited Performance Warranty. The Developer warrants that, for a period of 1 month starting on the date of delivery OR installation of the Software, the Software will perform substantially in accordance with the functional specifications set forth in the documentation, but only if the Software is installed and operated in accordance with the Developer's documentation and other instructions.
 11.4. Disclaimer. The Developer does not warrant that the functions contained in the Software will meet the Licensee's requirements or operate in the combination desired by the Licensee, or that the Software's operation will be uninterrupted or error free. The Developer does not make and will not be liable for any warranties other than those expressly included in this agreement.
+
 12. Acknowledgments
 12.1. Independent Contractor. The Developer is an independent contractor. Nothing contained in this agreement creates a partnership, joint venture, employer/employee, principal-and-agent, or any similar relationship between the parties.
 12.2. Proprietary Rights. The parties acknowledge that the development of the Software is "work for hire" within the meaning of the Copyright Act of 1976, as amended on one or more occasions, and that the Software will be the Customer's sole property.
 12.3. Consent to Use of Data. The Developer may collect and use technical information gathered as part of its support services, but may only use this information to improve its products and services. The Developer shall not disclose this any of this information in a form that personally identifies the Customer or it clients.
 12.4. Government End Users. If the Software and related documentation are supplied to or purchased by or on behalf of the United States Government, then the Software is deemed to be "commercial software" as that term is used in the Federal Acquisition Regulation system. The rights of the United States will not exceed the minimum rights set forth in FAR 52.227-19 for "restricted computer software". All other terms and conditions of this agreement otherwise apply.
+
 13. Confidentiality
 13.1. Confidentiality Obligations. During the term of this agreement and for 6 months afterward, the Developer shall hold all Confidential Information in confidence in accordance with the terms of this agreement.
 13.2. Use Solely for Purpose. The Developer shall use the Confidential Information in accordance with, and solely for the purpose of providing its services under, the terms of this agreement.
 
 14. Assignment of Rights. Upon acceptance of the Software and payment of all compensation due to the Developer, the Developer agrees to grant and assign, and hereby grants and assigns, to the Customer its entire interest in the Software (including all intellectual and other property rights).
+
 15. Indemnification
 15.1. Developer's Indemnity. The Developer shall indemnify the Customer and its officers, directors, employees, agents, and affiliates, against all claims, liability, costs, and expenses (including attorneys' fees) arising from any third party claim or proceeding against the Customer
 (a) based on any claim that the Software [or any services performed under this agreement] infringes or violates any intellectual or other property right, or
 (b) that alleges any negligent act or omission or willful conduct of the Developer[ or its directors, officers, employees, agents, or affiliates].
 15.2. Notice of Claim. The Customer shall give prompt written notice to the Developer of any claim or potential claim for indemnification under this agreement.
 15.3. Exclusive Remedies. The rights granted under this section 16 (Indemnification) are the exclusive remedies available under this agreement in connection with the claims and losses that this section addresses.
+
 16. Limitation of Liability. Neither party will be liable for breach-of-contract damages that the breaching party could not reasonably have foreseen on entering into this agreement.
+
 17. Termination
 17.1. Termination upon Notice. Either party may terminate this agreement for any reason upon 14 days' Notice to the other party.
 17.2. Termination for Cause. If either party
@@ -96,6 +105,7 @@ the non-breaching or non-defaulting party may terminate this agreement, with imm
 (ii) the Customer will continue to exercise all rights to the Software that it has acquired under this agreement,
 (iii) the Developer shall immediately deliver to the Customer all Software, documentation, source code, and other Customer property in its possession relating to the Software and then destroy all copies in its possession or control, and
 (iv) the Customer shall pay the Developer for all services rendered and work performed up to the effective date of termination, unless the Customer has terminated for cause, in which case it will only be required to pay fair value. The Developer shall provide the Customer with an invoice for its fees within 30 days of the effective date of the termination, and the Client shall pay the invoice within 14 days of receipt.
+
 18. General
 18.1. Entire Agreement. This agreement contains all the terms agreed to by the parties relating to its subject matter. It replaces all previous discussions, understandings, and agreements.
 18.2. Amendment. This agreement may only be amended by a written document signed by both parties.
@@ -115,13 +125,23 @@ the non-breaching or non-defaulting party may terminate this agreement, with imm
 18.13. Effectiveness of Agreement. This agreement is effective as of the date shown at the top of the first page, even if any signatures are made after that date.
 
 This agreement has been signed by the parties.
-[PARTY ONE NAME]
+
+Dr. Nikolas Bourbakis
+
 By:   ___________________________________
+
 Name:
+
 Title:
+
 Date
-[PARTY TWO NAME]
+
+Team 7
+
 By:   ___________________________________
+
 Name:
+
 [Title:]
+
 Date
