@@ -1,19 +1,22 @@
 ### Business Contract to be Signed by Dr. Bourbakis Next Week 04/11/2017
 
 Software Development Agreement
-This Software Development Agreement is made on April 11, 2017 between Team 7, whose principal place of residence is at Wright State University, and Dr. Nikolas Bourbakis, a CEG 4110 corporation with its principal place of business located at Room 207, Student Success Center.
+This Software Development Agreement is made on April 11, 2017 between Team 7, whose principal place of residence is at Wright State University, and Dr. Nikolas Bourbakis, a CEG 4110 corporation with its principal place of business located at Room 207, Student Success Center. 
 
 The parties agree as follows:
 1. Definitions. In addition to the terms defined above, the following definitions apply:
 1.1. "Confidential Information" means all business-related information, written or oral, that the Customer discloses or makes available to the Developer, directly or indirectly, through any means of communication or observation.
 1.2. "Software" means the programs created/used for the medical device voice detection system, and all associated documentation and other instructions.
 1.3. "Specifications" has the meaning given to it in section 3.1.
+
 2. Software Development Services. The Customer engages the Developer, and the Developer agrees, to perform services for the Customer to develop, deliver, and install/integrate the Voice Software in accordance with the terms of this agreement.
+
 3. Developer's Duties and Responsibilities
 3.1. Specifications. The Customer shall define the specifications, requirements, and deliverables.
 3.2. Development. The Developer shall design, develop, and install/implement the Voice Software in accordance with the Specifications.
 3.3. Delivery. The Developer shall use reasonable efforts to deliver the Voice Software to the Customer, no later than 1 day after the Effective Date OR as soon as practicable in accordance with the Specifications.
 3.4. Installation. The Developer and other Teams will be responsible for conducting all activities required to integrate the voice module and install the complete Software at the Customer's premises.
+
 4. Acceptance
 4.1. Acceptance Period. The Customer will have 10 days following the date of installation/integration to assess and test the Software.
 4.2. Completion. If the Developer in the Customer's opinion, delivers the Software in accordance with the Specifications, then the Developer will be deemed to have completed its delivery obligations.
@@ -34,27 +37,31 @@ In addition to the stated above, Team 7 agrees to assign named personnel to this
 
 •	Donald Taylor, Testing
 
-5. Change Orders
-5.1. Changes. The Customer may at any time request changes to the Specifications.
-5.2. Additional Time or Expense. If the proposed change will, in the Developer's reasonable opinion, require a delay in the delivery or installation of the Software or result in additional expense, then the Customer and the Developer shall confer. The Customer may in that case elect to either
-(a) withdraw its proposed change, or
-(b) require the Developer to deliver the Software with the proposed change, subject to the delay or additional expense or both.
-5.3. Termination. If the Developer is unable to accept, or chooses not to accept, the change order, the Customer may terminate the agreement upon notice to the Developer.
-6. Training
-6.1. Scope. The Developer shall provide the Customer with 1 class session (110 minutes) of training OR such training as the Customer may reasonably request on the use of the Software.
-6.2. Dates and Locations. The Developer shall conduct the training on the dates that the parties agree upon within Room 207, Student Success Center.
-6.3. Costs. The training Developer shall provide the training at $100 per session.
-7. Support and Maintenance
-7.1. Initial Period. The Developer shall provide the Customer no support and maintenance services post April 25th due to class constraints. Until then, the Developer shall provide the Customer maintenance if needed.
-
-8. Fees, Expenses, and Time
-8.1. Fees. The Customer shall pay the Developer
+5. Fees, Expenses, and Time
+5.1. Fees. The Customer shall pay the Developer
 (a) $5,000 upon signature of this agreement as a down payment, and
 (b) $200 for every hour spent working on the Voice Software by Team 7. 
-8.2. Expenses. The Customer shall reimburse the Developer for all reasonable expenses that the Developer incurs in developing the Software, but only if the Customer has given its prior approval to the expenses.
-8.3 Time. The Voice Project shall take the Developers (Team 7) roughly 60 hours. 
-8.4. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
-8.5. Late Payments. Any amount not paid when due will bear interest from the due date until paid at a rate equal to [1]% per month ([12.68]% annually) or the maximum allowed by law, whichever is less.
+5.2. Expenses. The Customer shall reimburse the Developer for all reasonable expenses that the Developer incurs in developing the Software, but only if the Customer has given its prior approval to the expenses.
+5.3 Time. The Voice Project shall take the Developers (Team 7) roughly 60 hours. 
+5.4. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
+5.5. Late Payments. Any amount not paid when due will bear interest from the due date until paid at a rate equal to [1]% per month ([12.68]% annually) or the maximum allowed by law, whichever is less.
+
+6. Requirements
+6.1 Project Outline. The voice recognition software will be used in a health care setting for Doctor's to be able to access and read out important and confidential information on their patient's medical device such as vitals and other data. The voice software will define simple words to use as "passwords". Then the voice software will check the pattern of the doctor's voice. If the voice recording is above 75% matching for the authorized Doctor, then he/she will be authenticated and be granted access to that medical devices data. If the voice pattern does not exceed 75% matching, then he/she can try again. Lastly, if the attempts to authenticate fail 3 or more times, then the device decides that this user attempting to authenticate is not the authorized Doctor and will not allow them access.
+
+7. Change Orders
+7.1. Changes. The Customer may at any time request changes to the Specifications.
+7.2. Additional Time or Expense. If the proposed change will, in the Developer's reasonable opinion, require a delay in the delivery or installation of the Software or result in additional expense, then the Customer and the Developer shall confer. The Customer may in that case elect to either
+(a) withdraw its proposed change, or
+(b) require the Developer to deliver the Software with the proposed change, subject to the delay or additional expense or both.
+7.3. Termination. If the Developer is unable to accept, or chooses not to accept, the change order, the Customer may terminate the agreement upon notice to the Developer.
+
+8. Training
+8.1. Scope. The Developer shall provide the Customer with 1 class session (110 minutes) of training OR such training as the Customer may reasonably request on the use of the Software.
+8.2. Dates and Locations. The Developer shall conduct the training on the dates that the parties agree upon within Room 207, Student Success Center.
+8.3. Costs. The training Developer shall provide the training at $100 per session.
+8. Support and Maintenance
+8.1. Initial Period. The Developer shall provide the Customer no support and maintenance services post April 25th due to class constraints. Until then, the Developer shall provide the Customer maintenance if needed.
 
 9. Term. This agreement will begin on April 11, 2017 and continue until the Developer has performed all its obligations under this agreement, unless terminated earlier.
 
