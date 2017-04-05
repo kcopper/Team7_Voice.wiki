@@ -42,7 +42,7 @@ In addition to the stated above, Team 7 agrees to assign named personnel to this
 **6. Fees, Expenses, and Time**
 6.1. Fees. The Customer shall pay the Developer
 (a) $5,000 upon signature of this agreement as a down payment, and
-(b) $200 for every hour spent working on the Voice Software by Team 7. 
+(b) $200 for every hour spent working on the Voice Software. 
 6.2. Expenses. The Customer shall reimburse the Developer for all reasonable expenses that the Developer incurs in developing the Software, but only if the Customer has given its prior approval to the expenses.
 6.3 Time. The Voice Project shall take the Developers (Team 7) roughly 60 hours. 
 6.4. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
