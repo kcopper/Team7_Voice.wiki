@@ -1,4 +1,4 @@
-**Information From Professor:** 1 page document (contract), client will sign it. How long it will take to do it, how much per hour to do it, what kind of requirements needed to do it. Find open source voice recognition. We need to make 2 major changes. Define simple words to use as passwords. Check pattern of the doctor (plus/minus up and down pattern), if you don’t exceed 75% of matching voice or above, then try again / rejection. Gets 2-3 tries, exceed that, then that is not the correct doctor and don’t allow them access. 
+**Information From Client (Dr. Bourbakis):** 1 page document (contract), client will sign it. How long it will take to do it, how much per hour to do it, what kind of requirements needed to do it. Find open source voice recognition. We need to make 2 major changes. Define simple words to use as passwords. Check pattern of the doctor (plus/minus up and down pattern), if you don’t exceed 75% of matching voice or above, then try again / rejection. Gets 2-3 tries, exceed that, then that is not the correct doctor and don’t allow them access. 
 
 **Application Domain:** Health care, doctors office, hospital
 
@@ -16,11 +16,11 @@
 
 **Is the software affordable / profitable:** Yes. Needed in health care industry. 
 
+**Glossary:** "Confidential Information" means all business-related information, written or oral, that the Customer discloses or makes available to the Developer, directly or indirectly, through any means of communication or observation. "Software" means the programs created/used for the medical device voice detection system, and all associated documentation and other instructions. 
+
 **Business Model:** With the application domain defined, you can build a business model using UML diagrams to describe the client’s business processes. The business model is used to determine client’s initial requirements, then iteration.
 
 **Use Case models:** show interaction between software product and environment (i.e. Customer -> [banking software] -> Teller). 
-
-**Glossary:** if needed, Dictionary with definitions in case of ‘technical words’.
 
 **Business Model/Process Example:**
 ![business diagram example](http://i.imgur.com/LcGmctv.png)
