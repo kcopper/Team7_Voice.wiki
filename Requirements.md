@@ -20,10 +20,9 @@
 
 **Business Model:** With the application domain defined, you can build a business model using UML diagrams to describe the client’s business processes. The business model is used to determine client’s initial requirements, then iteration.
 
-**Use Case models:** show interaction between software product and environment (i.e. Customer -> [banking software] -> Teller). 
+![business diagram example](http://i.imgur.com/D4L474Z.png)
 
-**Business Model/Process Example:**
-![business diagram example](http://i.imgur.com/LcGmctv.png)
+**Use Case models:** show interaction between software product and environment (i.e. Customer -> [banking software] -> Teller). 
 
 **Use Case Example:**
 ![use case example](http://i.imgur.com/xmajr13.png)
