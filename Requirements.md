@@ -24,5 +24,11 @@
 
 **Use Case models:** show interaction between software product and environment (i.e. Customer -> [banking software] -> Teller). 
 
-**Use Case Example:**
-![use case example](http://i.imgur.com/xmajr13.png)
+**Use Case 1 (Doctor Successfully Authenticated):**
+![use case example1](http://i.imgur.com/RpA8jHD.png)
+
+**Use Case 2 (Authentication Failed 3+ Times(Access Denied)):**
+![use case example2](http://i.imgur.com/5EkIx9e.png)
+
+**Use Case 3 (Authentication Failed Less Than 3 Times (Reattempt Authentication)):**
+![use case example2](http://i.imgur.com/HLYfFYG.png)
