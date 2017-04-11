@@ -1,7 +1,7 @@
 ### Business Contract to be Signed by Dr. Bourbakis Next Week 04/11/2017
 
 Software Development Agreement
-This Software Development Agreement is made on April 11, 2017 between Team 7, whose principal place of residence is at Wright State University, and Dr. Nikolas Bourbakis, a CEG 4110 corporation with its principal place of business located at Room 207, Student Success Center. 
+This Software Development Agreement is made on April 11, 2017 between Team 7, whose principal place of residence is at Wright State University, and Dr. Nikolaos Bourbakis, a CEG 4110 corporation with its principal place of business located at Room 207, Student Success Center. 
 
 The parties agree as follows:
 
@@ -44,7 +44,7 @@ In addition to the stated above, Team 7 agrees to assign named personnel to this
 (a) $5,000 upon signature of this agreement as a down payment, and
 (b) $200 for every hour spent working on the Voice Software. 
 6.2. Expenses. The Customer shall reimburse the Developer for all reasonable expenses that the Developer incurs in developing the Software, but only if the Customer has given its prior approval to the expenses.
-6.3 Time. The Voice Project shall take the Developers (Team 7) roughly 60 hours. 
+6.3 Time. The Voice Project shall take the Developers (Team 7) roughly 40 hours. 
 6.4. Payment Due Date. All fees under this agreement will be due and payable in full to the Developer no later than 10 days after the date of the Developer's invoice.
 6.5. Late Payments. Any amount not paid when due will bear interest from the due date until paid at a rate equal to [1]% per month ([12.68]% annually) or the maximum allowed by law, whichever is less.
 
@@ -143,7 +143,7 @@ the non-breaching or non-defaulting party may terminate this agreement, with imm
 
 This agreement has been signed by the parties.
 
-Dr. Nikolas Bourbakis
+Dr. Nikolaos Bourbakis
 
 By:   ___________________________________
 
