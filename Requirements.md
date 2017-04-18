@@ -22,6 +22,8 @@
 
 ![business diagram example](http://i.imgur.com/D4L474Z.png)
 
+Business Model XML Here: https://github.com/kcopper/Team7_Voice/blob/master/business_model.xml
+
 **Use Case models:** show interaction between software product and environment (i.e. Customer -> [banking software] -> Teller). 
 
 **Use Case 1 (Doctor Successfully Authenticated):**
