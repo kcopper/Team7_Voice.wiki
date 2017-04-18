@@ -1,3 +1,7 @@
-From our high level requirements I drew out this high level class requirements list
+From our layman term requirements I drew out this high level class requirements diagram.
 
 ![Class UML](http://i.imgur.com/KCLrcTf.png)
+
+This is the basic process that must take place for voice authentication below.
+
+![](http://imgur.com/tcGWIgw) 
