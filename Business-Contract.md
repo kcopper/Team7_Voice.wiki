@@ -1,3 +1,5 @@
+## UPDATED BUSINESS CONTRACT HERE: https://github.com/kcopper/Team7_Voice/blob/master/Team7_Business_Contract.docx
+
 ### Business Contract to be Signed by Dr. Bourbakis Next Week 04/11/2017
 
 Software Development Agreement
