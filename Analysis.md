@@ -1,3 +1,3 @@
-From our high level requirements 
+From our high level requirements I drew out this high level class requirements list
 
-![Class UML](http://imgur.com/a/xZzH9)
+![Class UML](http://i.imgur.com/KCLrcTf.png)
